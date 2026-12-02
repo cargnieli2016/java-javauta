@@ -1,0 +1,25 @@
+package etapaContrucao;
+
+public class PlantaCasa {
+    //Atributos
+    public int metragem;
+    public int numeroQuartos;
+    public int numeroBanheiros;
+    public String cor;
+    public String material;
+
+    public void construir() {
+        System.out.println("A casa foi construída e as características são:");
+        System.out.println("Metragem da casa " + metragem);
+        System.out.println("Números de quartos da casa " + numeroQuartos);
+        System.out.println("Números de banheiros da casa " + numeroBanheiros);
+        System.out.println("Material da casa " + material);
+    }
+
+    public void pintar() {
+        System.out.println("A casa foi pintada e as características são:");
+        System.out.println("A cor da casa é " + cor);
+    }
+
+
+}

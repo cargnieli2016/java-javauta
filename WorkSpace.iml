@@ -9,6 +9,8 @@
       <sourceFolder url="file://$MODULE_DIR$/Exercicios/2 - Lógica de Programação - Estruturas Condicionais" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/Exercicios/3 - Lógica de Programação - Estruturas Repetitivas" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/primeiro-projeto/3 - Lógica de Programação - Estruturas Repetitivas/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/primeiro-projeto/4 - JDK 25/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/primeiro-projeto/5 - Orientação a Objetos/src" isTestSource="false" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
