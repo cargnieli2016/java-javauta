@@ -21,5 +21,9 @@ public class PlantaCasa {
         System.out.println("A cor da casa é " + cor);
     }
 
+    public int somarMetragem() {
+        return metragem * numeroQuartos * numeroBanheiros;
+    }
+
 
 }

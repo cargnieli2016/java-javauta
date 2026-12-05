@@ -15,5 +15,9 @@ public class Casa {
         //Chamada da função (método) da ordem:
         casa.construir();
         casa.pintar();
+
+        int resultado = casa.somarMetragem();
+        System.out.println("a soma da metragem é de " + resultado + " m²");
+
     }
 }
