@@ -21,8 +21,23 @@ public class PlantaCasa {
         System.out.println("A cor da casa é " + cor);
     }
 
+    public void mudarCorParede(String novaCor) {
+        cor = novaCor;
+        pintar();
+    }
+
     public int somarMetragem() {
+
         return metragem * numeroQuartos * numeroBanheiros;
+    }
+
+    public void alterarCaracteristicas(int metros, int quartos, int banheiro, String mat) {
+        metragem = metros;
+        numeroQuartos = quartos;
+        numeroBanheiros = banheiro;
+        material = mat;
+        construir();
+
     }
 
 
