@@ -1,6 +1,6 @@
 package etapaContrucao;
 
-public class PlantaCasa {
+public class PlantaCasa implements Construcao {
     //Atributos
     public int metragem;
     public int numeroQuartos;
@@ -14,6 +14,16 @@ public class PlantaCasa {
         System.out.println("Números de quartos da casa " + numeroQuartos);
         System.out.println("Números de banheiros da casa " + numeroBanheiros);
         System.out.println("Material da casa " + material);
+    }
+
+    @Override
+    public void pintar(String cor) {
+        System.out.println("Pintando a casa com a cor " + cor);
+    }
+
+    @Override
+    public int calcularCustoConstrucao(int custoPorMetro) {
+        return metragem + custoPorMetro;
     }
 
     public void pintar() {
