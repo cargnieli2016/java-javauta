@@ -1,4 +1,4 @@
-package etapaContrucao;
+package etapaconstrucao;
 
 public interface Construcao {
     void construir();

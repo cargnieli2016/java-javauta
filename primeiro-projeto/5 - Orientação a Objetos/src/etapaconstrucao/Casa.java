@@ -1,4 +1,4 @@
-import etapaContrucao.PlantaCasa;
+package etapaconstrucao;
 
 public class Casa {
     public static void main(String[] args) {

@@ -1,4 +1,4 @@
-package etapaContrucao;
+package etapaconstrucao;
 
 public class PlantaCasa implements Construcao {
     //Atributos
